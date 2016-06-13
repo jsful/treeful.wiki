@@ -1,6 +1,6 @@
 # Justin
 
-- Type checking
+- ~~Type checking~~
 - Print states in examples
 - Examples
   - Todo: One node containing more complex data, how to get and set
