@@ -9,6 +9,6 @@
 # Logan
 
 - Examples
-  - Counter: One node controlled and subscribed by two different components
+  - ~~Counter: One node controlled and subscribed by two different components~~
 - Add includeChild option
 - Drawing
