@@ -5,4 +5,5 @@
 
 # Logan
 
+- Add includeChild option
 - Drawing
