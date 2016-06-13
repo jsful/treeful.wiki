@@ -10,5 +10,5 @@
 
 - Examples
   - ~~Counter: One node controlled and subscribed by two different components~~
-- Add includeChild option
+- ~~Add includeChild option~~
 - Drawing
