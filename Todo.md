@@ -9,6 +9,6 @@
 
 - Examples
   - ~~Counter: One node controlled and subscribed by two different components~~
-  - Todo: One node containing more complex data, how to get and set
+  - ~~User Profile: Subscribing to parent node that listens to child nodes~~
 - ~~Add includeChild option~~
-- Drawing
+- Unsubscribe function
