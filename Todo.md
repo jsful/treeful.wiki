@@ -1,9 +1,8 @@
 # Justin
 
 - ~~Type checking~~
-- Print states in examples
-- Examples
-  - User Profile
+- ~~Print function~~
+- Readme
 
 # Logan
 
