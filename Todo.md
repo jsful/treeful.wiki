@@ -2,7 +2,7 @@
 
 - ~~Type checking~~
 - ~~Print function~~
-- Readme
+- Coverall
 
 # Logan
 
@@ -10,3 +10,4 @@
 - ~~User Profile Example: Subscribing to parent node that listens to child nodes~~
 - ~~Add includeChild option~~
 - ~~Unsubscribe function~~
+- Bug in unsubscribe
