@@ -2,8 +2,8 @@
 
 - ~~Type checking~~
 - ~~Print function~~
-- Coverall
-- Fix bug in unsubscribe
+- ~~Coverall~~
+- ~~Fix bug in unsubscribe~~
 - Extend treeful-dev.js
 
 # Logan
