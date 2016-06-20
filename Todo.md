@@ -5,7 +5,8 @@
 - ~~Coverall~~
 - ~~Fix bug in unsubscribe~~
 - Add unit test for subscribe/unsubscribe
-- Extend treeful-dev.js
+- Toggle, Increment, Push functions
+- Reverse state?
 
 # Logan
 
