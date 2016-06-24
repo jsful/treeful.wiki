@@ -4,8 +4,8 @@
 - ~~Print function~~
 - ~~Coverall~~
 - ~~Fix bug in unsubscribe~~
-- Add unit test for subscribe/unsubscribe
-- Toggle, Increment, Push functions
+- ~~Add unit test for subscribe/unsubscribe~~
+- ~~Toggle, Increment, Push functions~~
 - Reverse state?
 
 # Logan
