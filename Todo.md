@@ -6,6 +6,7 @@
 - ~~Fix bug in unsubscribe~~
 - ~~Add unit test for subscribe/unsubscribe~~
 - ~~Toggle, Increment, Push functions~~
+- New type of node for action only
 - Reverse state?
 
 # Logan
